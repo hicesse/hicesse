@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 314" width="880" height="314" role="img" aria-label="3 AM Boredom Receipt — Lyricyiel, FotoKitaBlur, wumpusPy">
+  <defs>
+    <pattern id="deskdots-light" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#C7C5BC"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Helvetica Neue', 'Arial Black', 'Segoe UI', Inter, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+
+  <!-- Desk Backdrop -->
+  <rect x="1" y="1" width="878" height="312" fill="#F1F0EA" stroke="#111111" stroke-width="2"/>
+  <rect x="2" y="2" width="876" height="310" fill="url(#deskdots-light)"/>
+
+  <!-- ========================================================= -->
+  <!-- LEFT: PHYSICAL JAGGED THERMAL RECEIPT                     -->
+  <!-- ========================================================= -->
+  <g>
+    <!-- Drop Shadow behind jagged receipt -->
+    <polygon points="24,18 36,25 48,18 60,25 72,18 84,25 96,18 108,25 120,18 132,25 144,18 156,25 168,18 180,25 192,18 204,25 216,18 228,25 240,18 252,25 264,18 276,25 288,18 300,25 312,18 324,25 336,18 348,25 360,18 372,25 384,18 396,25 408,18 420,25 432,18 436,25 436,289 436,296 424,289 412,296 400,289 388,296 376,289 364,296 352,289 340,296 328,289 316,296 304,289 292,296 280,289 268,296 256,289 244,296 232,289 220,296 208,289 196,296 184,289 172,296 160,289 148,296 136,289 124,296 112,289 100,296 88,289 76,296 64,289 52,296 40,289 28,296 24,25" transform="translate(6, 6)" fill="#111111" opacity="0.85"/>
+    <!-- Receipt Paper -->
+    <polygon points="24,18 36,25 48,18 60,25 72,18 84,25 96,18 108,25 120,18 132,25 144,18 156,25 168,18 180,25 192,18 204,25 216,18 228,25 240,18 252,25 264,18 276,25 288,18 300,25 312,18 324,25 336,18 348,25 360,18 372,25 384,18 396,25 408,18 420,25 432,18 436,25 436,289 436,296 424,289 412,296 400,289 388,296 376,289 364,296 352,289 340,296 328,289 316,296 304,289 292,296 280,289 268,296 256,289 244,296 232,289 220,296 208,289 196,296 184,289 172,296 160,289 148,296 136,289 124,296 112,289 100,296 88,289 76,296 64,289 52,296 40,289 28,296 24,25" fill="#FFFDF8" stroke="#C8C6BC" stroke-width="1.2"/>
+
+    <text x="230" y="48" text-anchor="middle" class="mono" font-size="13" font-weight="900" fill="#111111">COCOA'S 3 AM BOREDOM MART</text>
+    <text x="230" y="64" text-anchor="middle" class="mono" font-size="9.5" fill="#575752">FUN BUILDS ONLY · ZERO LONG-TERM PLANS</text>
+    <line x1="44" y1="76" x2="416" y2="76" stroke="#111111" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <!-- Line Items (3 active fun builds; Cupcream removed) -->
+    <text x="44" y="102" class="mono" font-size="11.5" font-weight="800" fill="#111111">01  LYRICYIEL</text>
+    <text x="416" y="102" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#111111">60 FPS</text>
+    <text x="68" y="118" class="mono" font-size="9.5" fill="#575752">ASCII &amp; halftone music player (0.1% CPU)</text>
+
+    <text x="44" y="146" class="mono" font-size="11.5" font-weight="800" fill="#111111">02  FOTOKITABLUR</text>
+    <text x="416" y="146" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#111111">10 FX</text>
+    <text x="68" y="162" class="mono" font-size="9.5" fill="#575752">Dual-hand MediaPipe CRT toy (pinch to warp)</text>
+
+    <text x="44" y="190" class="mono" font-size="11.5" font-weight="800" fill="#111111">03  WUMPUSPY</text>
+    <text x="416" y="190" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#111111">A* + KB</text>
+    <text x="68" y="206" class="mono" font-size="9.5" fill="#575752">Python agent with A* pathing &amp; ASCII grid</text>
+
+    <line x1="44" y1="224" x2="416" y2="224" stroke="#111111" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="44" y="241" class="mono" font-size="10" font-weight="800" fill="#111111">ROADMAP / MAINTENANCE</text>
+    <text x="416" y="241" text-anchor="end" class="mono" font-size="10" font-weight="800" fill="#E11D48">$0.00 (NOPE)</text>
+
+    <!-- Barcode -->
+    <rect x="143.3" y="250" width="5.4" height="22" fill="#111111"/>
+    <rect x="154.9" y="250" width="3.6" height="22" fill="#111111"/>
+    <rect x="170.9" y="250" width="1.8" height="22" fill="#111111"/>
+    <rect x="182.5" y="250" width="3.6" height="22" fill="#111111"/>
+    <rect x="191.9" y="250" width="7.2" height="22" fill="#111111"/>
+    <rect x="207.9" y="250" width="1.8" height="22" fill="#111111"/>
+    <rect x="217.3" y="250" width="5.4" height="22" fill="#111111"/>
+    <rect x="228.9" y="250" width="7.2" height="22" fill="#111111"/>
+    <rect x="244.9" y="250" width="1.8" height="22" fill="#111111"/>
+    <rect x="256.5" y="250" width="1.8" height="22" fill="#111111"/>
+    <rect x="265.9" y="250" width="7.2" height="22" fill="#111111"/>
+    <rect x="279.7" y="250" width="3.6" height="22" fill="#111111"/>
+    <rect x="293.5" y="250" width="3.6" height="22" fill="#111111"/>
+    <rect x="302.9" y="250" width="5.4" height="22" fill="#111111"/>
+    <text x="230" y="286" text-anchor="middle" class="mono" font-size="8.5" letter-spacing="2" fill="#575752">01101000-HICESSE-001</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- RIGHT: SIDE-QUEST NOTE WINDOW                             -->
+  <!-- ========================================================= -->
+  <g transform="translate(466, 32)">
+    <rect x="6" y="6" width="384" height="246" fill="#111111"/>
+    <rect x="0" y="0" width="384" height="246" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+    <rect x="0" y="0" width="384" height="26" fill="#E7E5DC" stroke="#111111" stroke-width="2"/>
+    <text x="12" y="17" class="mono" font-size="10.5" font-weight="800" fill="#111111">NOTE.TXT — SIDE QUESTS</text>
+
+    <text x="20" y="62" class="sans" font-size="24" font-weight="900" letter-spacing="-0.8" fill="#111111">Yes, these are just</text>
+    <text x="20" y="90" class="sans" font-size="24" font-weight="900" letter-spacing="-0.8" fill="#E11D48">fun builds.</text>
+
+    <text x="20" y="124" class="mono" font-size="11" fill="#4B4B47">Late-night experiments built to test</text>
+    <text x="20" y="141" class="mono" font-size="11" fill="#4B4B47">an idea or push a browser canvas way</text>
+    <text x="20" y="158" class="mono" font-size="11" fill="#4B4B47">harder than necessary.</text>
+
+    <text x="20" y="186" class="mono" font-size="11" fill="#4B4B47">No roadmap. No promises. Just playable.</text>
+
+    <line x1="20" y1="206" x2="364" y2="206" stroke="#111111" stroke-width="1"/>
+    <text x="20" y="227" class="mono" font-size="10.5" font-weight="700" fill="#059669">LINKS BELOW ↓  TRY THEM LIVE</text>
+  </g>
+</svg>
