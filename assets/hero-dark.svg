@@ -144,12 +144,12 @@
     <g transform="translate(16, 110)">
       <rect x="2" y="2" width="136" height="28" fill="#000000"/>
       <rect x="0" y="0" width="136" height="28" fill="#10141C" stroke="#E6EDF3" stroke-width="1.5"/>
-      <text x="68" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F2F5F8">[ NICE ]</text>
+      <text x="68" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#F2F5F8">[ AGREE ]</text>
     </g>
     <g transform="translate(166, 110)">
       <rect x="2" y="2" width="136" height="28" fill="#000000"/>
       <rect x="0" y="0" width="136" height="28" fill="#F0F3F7" stroke="#E6EDF3" stroke-width="1.5"/>
-      <text x="68" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#0A0C10">[ RESPECT ]</text>
+      <text x="68" y="18" text-anchor="middle" class="mono" font-size="10.5" font-weight="800" fill="#0A0C10">[ ACCEPT ]</text>
     </g>
   </g>
 
